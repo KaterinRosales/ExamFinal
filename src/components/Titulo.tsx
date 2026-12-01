@@ -1,7 +1,7 @@
 import { StyleSheet, Text } from "react-native";
 
 export default function Titulo() {
-  return <Text style={styles.titulo}>Bienvenido</Text>;
+  return <Text style={styles.titulo}>Mi Diario</Text>;
 }
 
 const styles = StyleSheet.create({

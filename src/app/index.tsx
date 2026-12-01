@@ -1,6 +1,5 @@
-import Titulo from "@/components/Titulo";
+import Bienvenida from "@/components/Bienvenida";
 import { View } from "react-native";
-
 export default function App() {
   return (
     <View
@@ -9,9 +8,10 @@ export default function App() {
         justifyContent: "center",
         alignItems: "center",
         backgroundColor: "#ffc1ff",
+        padding: 20,
       }}
     >
-      <Titulo />
+      <Bienvenida />
     </View>
   );
 }
